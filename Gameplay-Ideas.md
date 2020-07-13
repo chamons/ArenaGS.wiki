@@ -1,0 +1,20 @@
+## Arena Small Scale Combat
+
+## Skills based upon equipment
+
+- Skills based upon equipment choices
+- Ammo & Cooldown based skills
+
+## Stats based upon Talent Tree
+
+- You don't equip "better armor" to get more health
+- However, you could equip an armor that gives you the "Reinforced Armor" status (20% health, -1 movement) or something.
+- Different items should have different power / flexibility tradeoffs, not raw power
+- However, maybe there is a rarity system where some traits are better, or you can get multiple on late game items.
+
+## Ideas
+Imagine two swords:
+- Both give slash, forward thrust, and parry skill (Default for all sword)
+- One has the trait Quickness which applies a status to the player. Even 5 seconds the next slash is instant.
+    - Could be good for hit-and-run gameplay, possibly with some items to add poison or other on-hit effects
+- One has the traits Airborn (Add skill flying leap 15 second cooldown, move 6 tiles forward, strike the first enemy in path) and Stone Skin (Activate, next 2 attacks do 1 reduce damage, -1 movement while active).
