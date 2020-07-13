@@ -11,6 +11,7 @@
 - However, you could equip an armor that gives you the "Reinforced Armor" status (20% health, -1 movement) or something.
 - Different items should have different power / flexibility tradeoffs, not raw power
 - However, maybe there is a rarity system where some traits are better, or you can get multiple on late game items.
+- Maybe something like Dawn of War 2, where there are 4-5 point dumps, and you add them to get abilities, or a full tree?
 
 ## Ideas
 Imagine two swords:
