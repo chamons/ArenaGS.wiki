@@ -18,3 +18,4 @@ Imagine two swords:
 - One has the trait Quickness which applies a status to the player. Even 5 seconds the next slash is instant.
     - Could be good for hit-and-run gameplay, possibly with some items to add poison or other on-hit effects
 - One has the traits Airborn (Add skill flying leap 15 second cooldown, move 6 tiles forward, strike the first enemy in path) and Stone Skin (Activate, next 2 attacks do 1 reduce damage, -1 movement while active).
+    - You have mobility and the ability to tank some damage, if you know it is coming. 
