@@ -1,6 +1,6 @@
 # Phase 0 - Draw Needed Stuff
 - [x] Basic UI (Screen, Font, Icons, Sprites, Basic Animations)
-- [ ] Basic Interactions (Keyboard & Mouse, modal target selection)
+- [x] Basic Interactions (Keyboard & Mouse, modal target selection)
    - Usher trait for Scenes (Scenes have an usher that gets KB/Mouse events and overlay drawing)
 
 # Phase 1 - Physics
