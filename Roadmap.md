@@ -4,7 +4,7 @@
    - Usher trait for Scenes (Scenes have an usher that gets KB/Mouse events and overlay drawing)
 
 # Phase 1 - Physics
-- [ ] Map
+- [x] Map
    - Need overlay showing what areas are valid for walking for each image (?).
 - [ ] Movement (only so many valid spots)
 - [ ] Time (CT?)
