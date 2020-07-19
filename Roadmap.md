@@ -7,6 +7,7 @@
 - [x] Map
    - Need overlay showing what areas are valid for walking for each image (?).
 - [ ] Movement (only so many valid spots)
+   - With animation, not as crow flies.
 - [ ] Time (CT?)
 - [ ] Super Basic AI (Random move)
 
