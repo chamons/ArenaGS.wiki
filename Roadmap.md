@@ -8,8 +8,8 @@
    - Need overlay showing what areas are valid for walking for each image (?).
 - [x] Movement (only so many valid spots)
    - With animation, not as crow flies.
-- [ ] Time (CT?)
-- [ ] Super Basic AI (Random move)
+- [x] Time (CT?)
+- [x] Super Basic AI (Random move)
 
 # Phase 2 - Make it more real
 - [ ] Skills
