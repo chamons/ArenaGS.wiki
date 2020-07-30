@@ -12,7 +12,7 @@
 - [x] Super Basic AI (Random move)
 
 # Phase 2 - Make it more real
-- [ ] Skills
+- [x] Skills
 - [ ] Cool down, ammo
 - [ ] Delayed "don't stand there"
 - [ ] Some super basic stats
