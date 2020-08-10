@@ -14,12 +14,14 @@
 # Phase 2 - Make it more real
 - [x] Skills
 - [x] Cool down, ammo
-- [ ] Delayed "don't stand there"
+- [x] Delayed "don't stand there"
 - [ ] Some super basic stats
 - [ ] Serialization (Save/Load)
 
-# Phase 3 - Data Files
-- [ ] Move as much as reasonable to resources files
+# Phase 3 - Content II
+- [ ] Implement one weapon as fully as possible (Gunslinger pistols')
+- [ ] Implement one enemy as a multi-stage boss
+- [ ] Move as much as reasonable to resources files?
 
 # Phase 4 - Tech Demo
 - [ ] - 3 back to back interesting fights
@@ -27,3 +29,4 @@
 # Later
 - [ ] UX to see next X actions?
 - [ ] Advanced Interactions (Tooltips)
+- [ ] Multi target/multi-shot
