@@ -1,0 +1,8 @@
+- Combat Roll
+- Jump
+- Jet pack
+- Teleport
+- Regeneration potions
+- Boomerangs
+- bombs
+- hook shots 
