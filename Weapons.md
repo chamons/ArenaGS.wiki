@@ -22,19 +22,15 @@ AreanGS, as Gunpowder and Sorcery suggests, is a magictech and steampunk'ish wor
 ### Melee
 
 - Sword and board (shield) - The iconic **sustain** weapon for those who want to get in close and personal with your neighborhood dragon. The sword can slice bleeds, parry, and do plenty of hacking and slashing. The shield trades endurance for time, letting you "tank" hit after hit. Nothing necessarily technological or arcane here by default. 
-- 2h weapon - Large maces, Battle Axes, and other 2 handed weapons of mass destruction can be tricky to use effectively but in the hands of a master can take apart a foe. Defense can be difficult, so the style tends to be **proc based**, using reach and raw power to hold off attacks - waiting for a moment to unleash hell. Nothing necessarily technological or arcane here by default. 
-- Air Spear - An unorthodox weapon of the highlands, the air spear channels arcane and melee with grace and dexterity. Without the raw power of 2 handed weapons or the defense of a strong shield users must prepare the field before unleashing a flurry of combo attacks and then disengage for another pass. The crystallized essence of the mountain air allows buffeting whirlwinds and blasts of gale force winds to aid you.
-- Earth gloves - Classical stories often paint mages as tower dwelling artillery officers unwilling to enter the fray, but earth magic requires brawn and endurance. With these gloves, think boxing mage. Coat your skin with granite to **sustain** you and trade blows with the force of an earthquake. Raise pillars to tilt the field in your favor, summon spikes and even elements to wear down your foes.
+- 2h weapon - Large maces, Battle Axes, and other 2 handed weapons of mass destruction can be tricky to use effectively but in the hands of a master can take apart a foe. Defense can be difficult, so the style tends to be **proc based**, using reach and raw power to hold off attacks waiting for a moment to unleash hell. Nothing necessarily technological or arcane here by default. 
+- Air Spear - An unorthodox weapon of the highlands, the air spear channels arcane and melee with grace and dexterity. Without the raw power of 2 handed weapons or the defense of a strong shield users must prepare the field before unleashing a flurry of **combo** attacks and then disengage for another pass. The crystallized essence of the mountain air allows buffeting whirlwinds and blasts of gale force winds to aid you.
+- Earth gloves - Classical stories often paint mages as tower dwelling artillery officers unwilling to enter the fray, but earth magic requires brawn and endurance. With these gloves, think boxing mage. Coat your skin with granite to **sustain** you and trade blows with the force of an earthquake. Raise pillars to tilt the field in your favor, summon spikes and even elemental golems to wear down your foes.
 
 ### Ranged
 
-
-Pistols - proc
-Shotgun and engineering kit - sustain
-Long Rifles - combo
-
-
-Elemental staff - combo
-
-Storm and Smoke - proc
+- Pistols - The finest close ranged dueling ordnance for a budding gunslinger. Fueled with magicteck infused ammunition, they unleash elemental afflictions (burn, freeze, etc) and lay clouds of smoke with ease. Wait for the right moment in your shootout to *proc* and then fill them full of lead. 
+- Shotgun and engineering kit - With the marvels of modern technology why should anyone fight without support? *Sustain* yourself with turrets, "gadgets" such as a hookshot, and a pharmacy of concoctions. Though if all else fails, a double barreled shotgun will always see you through.  
+- Long Rifles - Don't miss the shot! Masters of the sniper battle, these rifles can be used effectively even in medium range fights with skill. *Combo* darts and mines to setup the fight, use smoke and invisibility to position yourself and then land the kill shot.
+- Elemental staff - combo
+- Storm and Smoke - proc
 
