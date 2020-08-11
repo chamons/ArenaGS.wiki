@@ -11,5 +11,30 @@ Weapons in AreanGS fall into three "families" of styles. Each weapon in a family
    - Think dragon ball spending two minutes yelling and then dropping a mountain on someone
 - Proc - [Proc](https://en.wiktionary.org/wiki/proc), as in an event triggered under certain circumstances, weapons react to second by second conditions to build long term benefit. A sword fighter parrying blow after blow, until the enemy over commits and then unleashes a cataclysmic counter attack.
    - Line up that shot. Wait for your moment and take it!
-- Sustain - Instead of depending primarily on bursts of damage, do a little 
+- Sustain - Instead of depending primarily on bursts of damage, do a little consistently and stay alive. 
     - Each bullet is closer, each dodge slows them. Bleed them, burn them. Keep dodging and don’t stop moving. Take the hit and hit back.
+    - Some of the damage could be from summons, DOTs, or other consistent effects. 
+
+## Kinds
+
+AreanGS, as Gunpowder and Sorcery suggests, is a magictech and steampunk'ish world where both live side by side and compete in the modern battleground. This late middle ages, where there are gunpowder weapons (and magic equivalent) but pikes and swords do have their place.
+
+### Melee
+
+- Sword and board (shield) - The iconic **sustain** weapon for those who want to get in close and personal with your neighborhood dragon. The sword can slice bleeds, parry, and do plenty of hacking and slashing. The shield trades endurance for time, letting you "tank" hit after hit. Nothing necessarily technological or arcane here by default. 
+- 2h weapon - Large maces, Battle Axes, and other 2 handed weapons of mass destruction can be tricky to use effectively but in the hands of a master can take apart a foe. Defense can be difficult, so the style tends to be **proc based**, using reach and raw power to hold off attacks - waiting for a moment to unleash hell. Nothing necessarily technological or arcane here by default. 
+- Air Spear - An unorthodox weapon of the highlands, the air spear channels arcane and melee with grace and dexterity. Without the raw power of 2 handed weapons or the defense of a strong shield users must prepare the field before unleashing a flurry of combo attacks and then disengage for another pass. The crystallized essence of the mountain air allows buffeting whirlwinds and blasts of gale force winds to aid you.
+- Earth gloves - Classical stories often paint mages as tower dwelling artillery officers unwilling to enter the fray, but earth magic requires brawn and endurance. With these gloves, think boxing mage. Coat your skin with granite to **sustain** you and trade blows with the force of an earthquake. Raise pillars to tilt the field in your favor, summon spikes and even elements to wear down your foes.
+
+### Ranged
+
+
+Pistols - proc
+Shotgun and engineering kit - sustain
+Long Rifles - combo
+
+
+Elemental staff - combo
+
+Storm and Smoke - proc
+
