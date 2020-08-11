@@ -29,7 +29,9 @@ AreanGS, as Gunpowder and Sorcery suggests, is a magictech and steampunk'ish wor
 ### Ranged
 
 - Pistols - The finest close ranged dueling ordnance for a budding gunslinger. Fueled with magicteck infused ammunition, they unleash elemental afflictions (burn, freeze, etc) and lay clouds of smoke with ease. Wait for the right moment in your shootout to *proc* and then fill them full of lead. 
-- Shotgun and engineering kit - With the marvels of modern technology why should anyone fight without support? *Sustain* yourself with turrets, "gadgets" such as a hookshot, and a pharmacy of concoctions. Though if all else fails, a double barreled shotgun will always see you through.  
+- Shotgun and engineering kit - With the marvels of modern technology why should anyone fight without support? *Sustain* yourself with turrets, "gadgets" such as a hookshot, and a pharmacy of concoctions. Though if all else fails, a double barreled shotgun will always see you through.
+  - 1 ammo shot, 2 ammo shot, Utility, Swap ammo
+  - Fire, physical, etc ammo change first two
 - Long Rifles - Don't miss the shot! Masters of the sniper battle, these rifles can be used effectively even in medium range fights with skill. *Combo* darts and mines to setup the fight, use smoke and invisibility to position yourself and then land the kill shot.
 - Elemental staff - The ranged arcane par excellence according to many, the staff can *combo* multiple elements due to duel-control crystals and heavy duty glyph carvings. Control the field with frost and wind, burn and ravage with fire and lightning, and then end things by literally drop a mountain upon them. 
 - Storm and Smoke - The island kingdoms perfected an unorthodox use of air and storm magic for assassinations and covert work, and if you know who to talk you may be able to get your hands one of this questionably legal crystal orbs. Jump via lightning itself, conjure walls of smoke, as you build a storm above. Once the time is right, *proc* yourself a lightning strike which you can channel into a devastating blast. 
