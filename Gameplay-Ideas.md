@@ -27,3 +27,8 @@ Imagine two swords:
 - Armor - 10/5 - From each hit reduce by 5 up to a total of 10 each turn. Better for many smaller hits
 - Dodge - 15 - From the first hit reduce by 15. Strong against a few hits.
 - Different enemies can have single and multi hits, so some are better than others.
+
+## Rewards 
+
+Rewards - two items and cash. 
+Shops - some guaranteed items and a random set. Maybe cost 5-8?
