@@ -6,3 +6,4 @@
 - Boomerangs
 - bombs
 - hook shots 
+- Cloak of shadows
