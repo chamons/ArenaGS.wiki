@@ -16,7 +16,7 @@
 - [x] Cool down, ammo
 - [x] Delayed "don't stand there"
 - [ ] Some super basic stats
-- [ ] Serialization (Save/Load)
+- [x] Serialization (Save/Load)
 
 # Phase 3 - Content II
 - [ ] Implement one weapon as fully as possible (Gunslinger pistols')
