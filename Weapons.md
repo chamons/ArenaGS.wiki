@@ -22,7 +22,7 @@ AreanGS, as Gunpowder and Sorcery suggests, is a magictech and steampunk'ish wor
 ### Melee
 
 - Sword and board (shield) - The iconic **sustain** weapon for those who want to get in close and personal with your neighborhood dragon. The sword can slice bleeds, parry, and do plenty of hacking and slashing. The shield trades endurance for time, letting you "tank" hit after hit. Nothing necessarily technological or arcane here by default. 
-- 2h weapon - Large maces, Battle Axes, and other 2 handed weapons of mass destruction can be tricky to use effectively but in the hands of a master can take apart a foe. Defense can be difficult, so the style tends to be **proc based**, using reach and raw power to hold off attacks waiting for a moment to unleash hell. Nothing necessarily technological or arcane here by default. 
+- 2h weapon - Large maces, Battle Axes, and other 2 handed weapons of mass destruction can be tricky to use effectively but in the hands of a master can take apart a foe. Defense can be difficult, so the style tends to be **proc based**, using reach and raw power to hold off attacks waiting for a moment to unleash hell. Nothing necessarily technological or arcane here by default. What about a steam powered steampunk hammer here instead?
 - Air Spear - An unorthodox weapon of the highlands, the air spear channels arcane and melee with grace and dexterity. Without the raw power of 2 handed weapons or the defense of a strong shield users must prepare the field before unleashing a flurry of **combo** attacks and then disengage for another pass. The crystallized essence of the mountain air allows buffeting whirlwinds and blasts of gale force winds to aid you.
 - Earth gloves - Classical stories often paint mages as tower dwelling artillery officers unwilling to enter the fray, but earth magic requires brawn and endurance. With these gloves, think boxing mage. Coat your skin with granite to **sustain** you and trade blows with the force of an earthquake. Raise pillars to tilt the field in your favor, summon spikes and even elemental golems to wear down your foes.
 
@@ -35,3 +35,12 @@ AreanGS, as Gunpowder and Sorcery suggests, is a magictech and steampunk'ish wor
 - Long Rifles - Don't miss the shot! Masters of the sniper battle, these rifles can be used effectively even in medium range fights with skill. *Combo* darts and mines to setup the fight, use smoke and invisibility to position yourself and then land the kill shot.
 - Elemental staff - The ranged arcane par excellence according to many, the staff can *combo* multiple elements due to duel-control crystals and heavy duty glyph carvings. Control the field with frost and wind, burn and ravage with fire and lightning, and then end things by literally drop a mountain upon them. 
 - Storm and Smoke - The island kingdoms perfected an unorthodox use of air and storm magic for assassinations and covert work, and if you know who to talk you may be able to get your hands one of this questionably legal crystal orbs. Jump via lightning itself, conjure walls of smoke, as you build a storm above. Once the time is right, *proc* yourself a lightning strike which you can channel into a devastating blast. 
+
+
+### Passives
+
+Each weapon has a passive trait which helps define the playstyle. It should provide some benefits, and possibly restrict some options for even more power. 
+
+Gunslinger’s resolve - gain a decaying dodge buff for every square you move and a decaying damage buff for every repeating shot against the same enemy
+Crusader’s Oath - Defensive buff based on distance from enemy. Offensive penalty based on distance. 
+Passive trinkets that produce minor version of each weapons passive
