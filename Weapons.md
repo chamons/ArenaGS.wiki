@@ -28,7 +28,7 @@ AreanGS, as Gunpowder and Sorcery suggests, is a magictech and steampunk'ish wor
 
 ### Ranged
 
-- Pistols - The finest close ranged dueling ordnance for a budding gunslinger. Fueled with magicteck infused ammunition, they unleash elemental afflictions (burn, freeze, etc) and lay clouds of smoke with ease. Wait for the right moment in your shootout to *proc* and then fill them full of lead. 
+- [[Dueling Pistols]] - The finest close ranged dueling ordnance for a budding gunslinger. Fueled with magicteck infused ammunition, they unleash elemental afflictions (burn, freeze, etc) and lay clouds of smoke with ease. Wait for the right moment in your shootout to *proc* and then fill them full of lead. 
 - Shotgun and engineering kit - With the marvels of modern technology why should anyone fight without support? *Sustain* yourself with turrets, "gadgets" such as a hookshot, and a pharmacy of concoctions. Though if all else fails, a double barreled shotgun will always see you through.
   - 1 ammo shot, 2 ammo shot, Utility, Swap ammo
   - Fire, physical, etc ammo change first two
