@@ -19,9 +19,8 @@
 - [x] Serialization (Save/Load)
 
 # Phase 3 - Content II
-- [ ] Implement one weapon as fully as possible (Gunslinger pistols')
+- [ ] Implement one weapon Fully (Gunslinger pistols')
 - [ ] Implement one enemy as a multi-stage boss
-- [ ] Move as much as reasonable to resources files?
 
 # Phase 4 - Tech Demo
 - [ ] - 3 back to back interesting fights
@@ -29,6 +28,7 @@
 # Later
 - [ ] Polish issues
 - [ ] UX to see next X actions?
+- [ ] Move as much as reasonable to resources files?
 - [ ] Advanced Interactions (Tooltips)
 - [ ] Playtesting
 - [ ] Multi target/multi-shot
