@@ -15,7 +15,7 @@
 - [x] Skills
 - [x] Cool down, ammo
 - [x] Delayed "don't stand there"
-- [ ] Some super basic stats
+- [x] Some super basic stats
 - [x] Serialization (Save/Load)
 
 # Phase 3 - Content II
@@ -27,6 +27,8 @@
 - [ ] - 3 back to back interesting fights
 
 # Later
+- [ ] Polish issues
 - [ ] UX to see next X actions?
 - [ ] Advanced Interactions (Tooltips)
+- [ ] Playtesting
 - [ ] Multi target/multi-shot
