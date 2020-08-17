@@ -1,6 +1,5 @@
 A random assortment of ideas for interesting boss fights and mechanics:
 
-- Bird charge in line, land aoe, shoot feathers. Explode after a round. 
 - Octopus boss, many arms
 - Knights elemental 
 - Super large monster
@@ -15,3 +14,11 @@ A random assortment of ideas for interesting boss fights and mechanics:
 - Dodge giant eye beam
 - Horde of zombies or bees 
 - Multiple boss phases 
+
+# Bird
+
+Phases:
+- Ranged beam in lines or melee hit with knock back?
+- Bird drops don’t stand there that explode into beams 
+- Spawn multiple eggs, high armor. If not destroyed in x turns spawn adds. 
+- Bird flies up then does a pass across the map, along with exploding feathers and an egg or two. 
