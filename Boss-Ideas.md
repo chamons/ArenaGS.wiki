@@ -14,6 +14,7 @@ A random assortment of ideas for interesting boss fights and mechanics:
 - Dodge giant eye beam
 - Horde of zombies or bees 
 - Multiple boss phases 
+- Flower boss?
 
 # Bird
 
