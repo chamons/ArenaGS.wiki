@@ -19,8 +19,30 @@
 - [x] Serialization (Save/Load)
 
 # Phase 3 - Content II
-- [ ] Implement one weapon Fully (Gunslinger pistols')
-- [ ] Implement one enemy as a multi-stage boss
+- [x] Temperature System
+   - [ ] Temperature Frost
+- [x] Status Effect System (and UI)
+- [x] Character overlays
+- [ ] UI to show enemy info in side bar (All stats + status) 
+- [ ] Enemies with multiple phases of behavior
+- [ ] Shoot & Move
+- [ ] Knockback
+- [ ] Show damage in log
+
+## GS Skills
+- [ ] Aimed shot [easy]
+- [ ] Triple shot [easy]
+- [ ] Shoot and move [moderate]
+- [ ] Atune ammo [hard]
+- [ ] Showdown [hard] ("Adrenaline" resource)
+- [ ] Bullets [very_hard]
+   
+## Bird Phases
+- [ ] Ranged Beam [easy]
+- [ ] Melee knockback [moderate] (AOE melee & Knockback)
+- [ ] Explosions with many beams [moderate]
+- [ ] Spawn armored eggs, spawn enemy on hatch [moderate]
+- [ ] Bird Pass [moderate] (if rest done)
 
 # Phase 4 - Tech Demo
 - [ ] - 3 back to back interesting fights
