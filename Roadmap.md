@@ -18,7 +18,7 @@
 - [x] Some super basic stats
 - [x] Serialization (Save/Load)
 
-# Phase 3 - Content II
+# Phase 3 - Content
 - [x] Temperature System
    - [ ] Temperature Frost
 - [x] Status Effect System (and UI)
