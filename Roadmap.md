@@ -23,7 +23,7 @@
    - [x] Temperature Frost
 - [x] Status Effect System (and UI)
 - [x] Character overlays
-- [ ] UI to show enemy info in side bar (All stats + status) 
+- [x] UI to show enemy info in side bar (All stats + status) 
 - [ ] Enemies with multiple phases of behavior
 - [ ] Shoot & Move
 - [ ] Knockback
