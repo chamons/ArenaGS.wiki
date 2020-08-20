@@ -20,7 +20,7 @@
 
 # Phase 3 - Content
 - [x] Temperature System
-   - [ ] Temperature Frost
+   - [x] Temperature Frost
 - [x] Status Effect System (and UI)
 - [x] Character overlays
 - [ ] UI to show enemy info in side bar (All stats + status) 
