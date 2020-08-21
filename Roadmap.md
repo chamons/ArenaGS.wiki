@@ -25,7 +25,7 @@
 - [x] Character overlays
 - [x] UI to show enemy info in side bar (All stats + status) 
 - [ ] Enemies with multiple phases of behavior
-- [ ] Shoot & Move
+- [x] Shoot & Move
 - [ ] Knockback
 - [ ] Show damage in log
 
