@@ -26,7 +26,7 @@
 - [x] UI to show enemy info in side bar (All stats + status) 
 - [ ] Enemies with multiple phases of behavior
 - [x] Shoot & Move
-- [ ] Knockback
+- [x] Knockback
 - [ ] Show damage in log
 
 ## GS Skills
