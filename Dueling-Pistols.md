@@ -1,15 +1,32 @@
-Gunpowder (Flashpowder?) is the explosive marriage of fire and air, throwing lead at unbelievable speeds. Gunslingers harness this power along with elemental ammunition, to forge their will into the law. 
+Flashpowder is the explosive marriage of fire and air, throwing lead at unbelievable speeds. Gunslingers harness this power along with elemental ammunition, to forge their will into the law. 
 
 ## Skills
 
-### General Ammo Effect:
+The gunslinger cycles through three kinds of ammo (Ignite, Cyclone, Magnum). 
+
+Each form of ammo provides a passive modification to abilities, modifies the Aimed and Triple shots skills directly, and provides a brief buff when switched to.
+
+## Magnum
+
+Magnum bullets use a super heavyweight core packed into an extended bullet with custom grain flashpowder to pack the maximum damage into each shot. The oversized design does pretty dramatically reduce range, in comparision to the other choices, and the lack of elemental effects tends to make the impact one dimensional. Since they have the highest base strength, Magnum bullets are the to-go choice when facing heavily armored foes.
+
+- Passive Effect: 
+- Aimed Shot:
+- Rapid Shot:
+- Ammo change buff: Make every shot count - "Your next shot p
+
+## Ignite
+
+## Cyclone
+
+### General Ammo Effect (All shots should have this):
 - Fire: Raise Temp
-- Ice: Lower Temp
+- Wind: Dodge reduction?
 - Physical: +damage
 
 ### Aimed shot (focus)
-- Fire: Explosive Shot
-- Wind: Air Lance
+- Fire: Explosive Shot (Massive Temp raise (to burning or almost))?
+- Wind: Air Lance 
 - Physical: Aimed Shot
 
 ### Triple shot
