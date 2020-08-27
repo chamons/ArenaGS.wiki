@@ -9,7 +9,7 @@ Heavy, air, frost, fire
 - Showdown - some resources, fill ammo, buff dodge and give all shots swift for 5 turns. One per battle?
 
 ## Other Ideas
-- Stacking buff on hit,￼ until reload?
+- Stacking buff on hit, until reload?
 - Quick draw?
 - Unload 6 shots of random ammo?
 - Rapid shot?
