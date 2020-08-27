@@ -17,12 +17,16 @@ Magnum bullets use a super heavyweight core packed into an extended bullet with 
 
 ## Ignite
 
-- Passive Effect: All shots increase target temperature
+Distilled dragon fire is packed into the hollow shell of Ignite bullets along with a impact trigger than ignites it upon impact. These bullets are relatively accurate to medium-long range, and thought they lack the raw stopping power of Magnum rounds they can ignite enemies in flame. Burning enemies take consistent damage that ignores armor and can not be dodged. Magnum rounds are a solid all-around solution as the burning damage will cook heavily armored or agile opponents equally, assuming you can pour on the heat.
+
+- Passive Effect: All shots increase target temperature. Enemies take ticking damage when hot enough.
 - Aimed Shot: Explosive Blast 
 - Rapid Shot:
 - Ammo change buff: ?
 
 ## Cyclone
+
+Cyclone bullets 
 
 - Passive Effect: 
 - Aimed Shot: Air Lance
