@@ -26,13 +26,12 @@ Distilled dragon fire is packed into the hollow shell of Ignite bullets along wi
 
 ## Cyclone
 
-Cyclone bullets 
+While Magnum and Ignite rounds prioritize damage in some form above all else, Cyclone bullets are born of another philosophy.  With the power of crystallized gales and gravity runes they are able to provide flexibility both in offense and defense. Bullets paths can be curved to track agile opponents, hurricane force winds can knock back and with sufficient charge even a bolt of lightning itself can be harnessed.
 
 - Passive Effect: 
 - Aimed Shot: Air Lance
 - Rapid Shot: Tornado Shot
 - Ammo change buff: ?
-
 
 ### Shoot and move (endurance)
 
