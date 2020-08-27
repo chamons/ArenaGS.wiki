@@ -27,7 +27,7 @@
 - [x] Enemies with multiple phases of behavior
 - [x] Shoot & Move
 - [x] Knockback
-- [ ] Show damage in log
+- [x] Show damage in log
 
 ## GS Skills
 - [ ] Aimed shot [easy]
