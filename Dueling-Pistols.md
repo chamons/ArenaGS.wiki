@@ -10,29 +10,25 @@ Each form of ammo provides a passive modification to abilities, modifies the Aim
 
 Magnum bullets use a super heavyweight core packed into an extended bullet with custom grain flashpowder to pack the maximum damage into each shot. The oversized design does pretty dramatically reduce range, in comparision to the other choices, and the lack of elemental effects tends to make the impact one dimensional. Since they have the highest base strength, Magnum bullets are the to-go choice when facing heavily armored foes.
 
-- Passive Effect: 
+- Passive Effect: +2 Strength on all shots. -2 range 
 - Aimed Shot:
 - Rapid Shot:
-- Ammo change buff: Make every shot count - "Your next shot p
+- Ammo change buff: ?
 
 ## Ignite
 
+- Passive Effect: All shots increase target temperature
+- Aimed Shot: Explosive Blast 
+- Rapid Shot:
+- Ammo change buff: ?
+
 ## Cyclone
 
-### General Ammo Effect (All shots should have this):
-- Fire: Raise Temp
-- Wind: Dodge reduction?
-- Physical: +damage
+- Passive Effect: 
+- Aimed Shot: Air Lance
+- Rapid Shot: Tornado Shot
+- Ammo change buff: ?
 
-### Aimed shot (focus)
-- Fire: Explosive Shot (Massive Temp raise (to burning or almost))?
-- Wind: Air Lance 
-- Physical: Aimed Shot
-
-### Triple shot
-- Fire: ?
-- Wind: Tornado Shot
-- Physical: Triple Shot
 
 ### Shoot and move (endurance)
 
@@ -43,6 +39,14 @@ Magnum bullets use a super heavyweight core packed into an extended bullet with 
 
 ### Showdown 
 - some resources, fill ammo, buff dodge and give all shots swift for 5 turns. One per battle?
+
+## Passive Buff Ideas
+- One in the chamber
+- Make it count
+- Perfect Aim
+- Hot hands
+- Quick draw
+- 
 
 ## Other Ideas
 - Stacking buff on hit, until reload?
