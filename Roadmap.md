@@ -24,7 +24,7 @@
 - [x] Status Effect System (and UI)
 - [x] Character overlays
 - [x] UI to show enemy info in side bar (All stats + status) 
-- [ ] Enemies with multiple phases of behavior
+- [x] Enemies with multiple phases of behavior
 - [x] Shoot & Move
 - [x] Knockback
 - [ ] Show damage in log
