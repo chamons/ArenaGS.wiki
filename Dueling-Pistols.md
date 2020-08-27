@@ -1,12 +1,31 @@
-## Ammo
-Heavy, air, frost, fire
+Gunpowder (Flashpowder?) is the explosive marriage of fire and air, throwing lead at unbelievable speeds. Gunslingers harness this power along with elemental ammunition, to forge their will into the law. 
 
 ## Skills
-- Aimed shot (focus) single shot with more strength 
-- Triple shot
-- Shoot and move  (endurance)
-- Random attune ammo
-- Showdown - some resources, fill ammo, buff dodge and give all shots swift for 5 turns. One per battle?
+
+### General Ammo Effect:
+- Fire: Raise Temp
+- Ice: Lower Temp
+- Physical: +damage
+
+### Aimed shot (focus)
+- Fire: Explosive Shot
+- Wind: Air Lance
+- Physical: Aimed Shot
+
+### Triple shot
+- Fire: ?
+- Wind: Tornado Shot
+- Physical: Triple Shot
+
+### Shoot and move (endurance)
+
+### Attune ammo
+- Should this be random, cycle consistently, or somehow allow choice
+- Should this provide a buff upon action?
+- Should this take a turn?
+
+### Showdown 
+- some resources, fill ammo, buff dodge and give all shots swift for 5 turns. One per battle?
 
 ## Other Ideas
 - Stacking buff on hit, until reload?
