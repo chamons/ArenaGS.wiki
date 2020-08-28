@@ -2,13 +2,17 @@ Flashpowder is the explosive marriage of fire and air, throwing lead at unbeliev
 
 ## Skills
 
-The gunslinger cycles through three kinds of ammo (Ignite, Cyclone, Magnum). 
+The gunslinger cycles through three kinds of ammo (Magnum, Ignite, Cyclone). 
 
 Each form of ammo provides a passive modification to abilities, modifies the Aimed and Triple shots skills directly, and provides a brief buff when switched to.
 
 ## Magnum
 
-Magnum bullets use a super heavyweight core packed into an extended bullet with custom grain flashpowder to pack the maximum damage into each shot. The oversized design does pretty dramatically reduce range, in comparision to the other choices, and the lack of elemental effects tends to make the impact one dimensional. Since they have the highest base strength, Magnum bullets are the to-go choice when facing heavily armored foes.
+Magnum bullets use a super heavyweight core packed into an extended bullet with custom grain flashpowder to pack the maximum damage into each shot. 
+
+The oversized design does pretty dramatically reduce range, in comparision to the other choices, and the lack of elemental effects tends to make the impact one dimensional.
+
+Since they have the highest base strength, Magnum bullets are the to-go choice when facing heavily armored foes.
 
 - Passive Effect: +2 Strength on all shots. -2 range 
 - Aimed Shot:
@@ -28,7 +32,7 @@ Distilled dragon fire is packed into the hollow shell of Ignite bullets along wi
 
 While Magnum and Ignite rounds prioritize damage in some form above all else, Cyclone bullets are born of another philosophy.  With the power of crystallized gales and gravity runes they are able to provide flexibility both in offense and defense. Bullets paths can be curved to track agile opponents, hurricane force winds can knock back and with sufficient charge even bolts of lightning can be harnessed.
 
-- Passive Effect: 
+- Passive Effect: +2 Range
 - Aimed Shot: Air Lance
 - Rapid Shot: Tornado Shot
 - Ammo change buff: ?
@@ -36,14 +40,20 @@ While Magnum and Ignite rounds prioritize damage in some form above all else, Cy
 ### Shoot and move (endurance)
 
 ### Attune ammo
-- Should this be random, cycle consistently, or somehow allow choice
+- Magnum -> Ignite -> Cyclone
 - Should this provide a buff upon action?
 - Should this take a turn?
 
 ### Showdown 
 - some resources, fill ammo, buff dodge and give all shots swift for 5 turns. One per battle?
 
-## Passive Buff Ideas
+## Passive Buff / Proc Ideas
+- Trigger Happy
+- Eagle Eye
+- Call your shot
+- Lucky Shot
+- Dirty Shot
+- Aimed Shot
 - One in the chamber
 - Make it count
 - Perfect Aim
