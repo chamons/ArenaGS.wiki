@@ -30,7 +30,7 @@
 - [x] Show damage in log
 
 ## GS Skills
-- [ ] Rework multiple skills to substitute at ammo switch, not use
+- [x] Rework multiple skills to substitute at ammo switch, not use
 - [ ] Aimed shot [easy]
 - [ ] Triple shot [easy]
 - [ ] Shoot and move [moderate]
