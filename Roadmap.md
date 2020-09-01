@@ -32,11 +32,11 @@
 ## GS Skills
 - [x] Rework multiple skills to substitute at ammo switch, not use
 - [x] Aimed shot [easy]
-- [ ] Triple shot [easy]
+- [x] Triple shot [easy]
 - [ ] Shoot and move [moderate]
-- [ ] Atune ammo [hard]
+- [x] Atune ammo [hard]
 - [ ] Showdown [hard] ("Adrenaline" resource)
-- [ ] Bullets [very_hard]
+- [x] Bullets [very_hard]
    
 ## Bird Phases
 - [ ] Ranged Beam [easy]
