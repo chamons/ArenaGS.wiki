@@ -31,7 +31,7 @@
 
 ## GS Skills
 - [x] Rework multiple skills to substitute at ammo switch, not use
-- [ ] Aimed shot [easy]
+- [x] Aimed shot [easy]
 - [ ] Triple shot [easy]
 - [ ] Shoot and move [moderate]
 - [ ] Atune ammo [hard]
