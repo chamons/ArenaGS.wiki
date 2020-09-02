@@ -51,11 +51,9 @@ While Magnum and Ignite rounds prioritize damage in some form above all else, Cy
 - Call your shot
 - Lucky Shot
 - Dirty Shot
-- Aimed Shot
 - One in the chamber
 - Make it count
 - Perfect Aim
-- Hot hands
 - Quick draw
 
 ## Other Ideas
