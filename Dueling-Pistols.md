@@ -14,9 +14,9 @@ The oversized design does pretty dramatically reduce range, in comparison to the
 
 Since they have the highest base strength, Magnum bullets are the to-go choice when facing heavily armored foes.
 
-- Aimed Shot: +2 Damage, -2 Range
-- Rapid Shot: +1 Damage (x3)
-- Move & Shoot: ?
+- Aimed Shot: +1 Damage. Adds "Aimed" self-buff. Next shot is +2 damage. -1 Range
+- Triple Shot: +1 Damage (x3) (But if aimed is brutal). -1 Range
+- Move & Shoot: +1 damage.
 
 
 ## Ignite
@@ -24,8 +24,8 @@ Since they have the highest base strength, Magnum bullets are the to-go choice w
 Distilled dragon fire is packed into the hollow shell of Ignite bullets along with a impact trigger than ignites it upon impact. These bullets are relatively accurate to medium-long range, and thought they lack the raw stopping power of Magnum rounds they can ignite enemies in flame. Burning enemies take consistent damage that ignores armor and can not be dodged. Magnum rounds are a solid all-around solution as the burning damage will cook heavily armored or agile opponents equally, assuming you can pour on the heat.
 
 - Explosive Blast: Raises temperature massively. Normal range and damage
-- Dragon's Breath: Raised temperature (3x). +1 range
-- Move & Shoot: ?
+- Dragon's Breath: Raises temperature (3x). +1 range
+- Move & Shoot: Raises temperature. Normal Range
 
 
 ## Cyclone
@@ -33,7 +33,7 @@ Distilled dragon fire is packed into the hollow shell of Ignite bullets along wi
 While Magnum and Ignite rounds prioritize damage in some form above all else, Cyclone bullets are born of another philosophy.  With the power of crystallized gales and gravity runes they are able to provide flexibility both in offense and defense. Bullets paths can be curved to track agile opponents, hurricane force winds can knock back and with sufficient charge even bolts of lightning can be harnessed.
 
 - Air Lance: Consumes static charge for knock back. +2 Range, -1 Damage
-- Tornado Shot: Consumes static charge for damage. (3x). +2 Range
+- Tornado Shot: Consumes static charge for damage. (3x). +1 Range
 - Move & Shoot: Add Static Charged status, applies piercing damage if struck with a skill that consumes it. +1 Range
 
 
