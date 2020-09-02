@@ -16,8 +16,8 @@ Since they have the highest base strength, Magnum bullets are the to-go choice w
 
 - Aimed Shot: +1 Damage. Adds "Aimed" self-buff. Next shot is +2 damage. -1 Range
 - Triple Shot: +1 Damage (x3) (But if aimed is brutal). -1 Range
-- Move & Shoot: +1 damage.
-
+- Quick Shot: +1 damage.
+- Utility: ?
 
 ## Ignite
 
@@ -25,8 +25,8 @@ Distilled dragon fire is packed into the hollow shell of Ignite bullets along wi
 
 - Explosive Blast: Raises temperature massively. Normal range and damage
 - Dragon's Breath: Raises temperature (3x). +1 range
-- Move & Shoot: Raises temperature. Normal Range
-
+- Hot Hands: Raises temperature. Normal Range
+- Utility: ?
 
 ## Cyclone
 
@@ -34,7 +34,8 @@ While Magnum and Ignite rounds prioritize damage in some form above all else, Cy
 
 - Air Lance: Consumes static charge for knock back. +2 Range, -1 Damage
 - Tornado Shot: Consumes static charge for damage. (3x). +1 Range
-- Move & Shoot: Add Static Charged status, applies piercing damage if struck with a skill that consumes it. +1 Range
+- Lightning Speed: Add Static Charged status, applies piercing damage if struck with a skill that consumes it. +1 Range
+- Utility: ?
 
 
 ### Shoot and move (endurance)
@@ -43,9 +44,6 @@ While Magnum and Ignite rounds prioritize damage in some form above all else, Cy
 - Magnum -> Ignite -> Cyclone
 - Should this provide a buff upon action?
 - Should this take a turn?
-
-### Showdown 
-- some resources, fill ammo, buff dodge and give all shots swift for 5 turns. One per battle?
 
 ## Passive Buff / Proc Ideas
 - Trigger Happy
