@@ -33,7 +33,7 @@
 - [x] Rework multiple skills to substitute at ammo switch, not use
 - [x] Aimed shot [easy]
 - [x] Triple shot [easy]
-- [ ] Shoot and move [moderate]
+- [x] Shoot and move [moderate]
 - [x] Atune ammo [hard]
 - [ ] Showdown [hard] ("Adrenaline" resource)
 - [x] Bullets [very_hard]
