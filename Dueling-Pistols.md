@@ -10,32 +10,32 @@ Each form of ammo provides a passive modification to abilities, modifies the Aim
 
 Magnum bullets use a super heavyweight core packed into an extended bullet with custom grain flashpowder to pack the maximum damage into each shot. 
 
-The oversized design does pretty dramatically reduce range, in comparision to the other choices, and the lack of elemental effects tends to make the impact one dimensional.
+The oversized design does pretty dramatically reduce range, in comparison to the other choices, and the lack of elemental effects tends to make the impact one dimensional.
 
 Since they have the highest base strength, Magnum bullets are the to-go choice when facing heavily armored foes.
 
-- Passive Effect: +2 Strength. -2 range 
-- Aimed Shot:
-- Rapid Shot:
-- Ammo change buff: ?
+- Aimed Shot: +2 Damage, -2 Range
+- Rapid Shot: +1 Damage (x3)
+- Move & Shoot: ?
+
 
 ## Ignite
 
 Distilled dragon fire is packed into the hollow shell of Ignite bullets along with a impact trigger than ignites it upon impact. These bullets are relatively accurate to medium-long range, and thought they lack the raw stopping power of Magnum rounds they can ignite enemies in flame. Burning enemies take consistent damage that ignores armor and can not be dodged. Magnum rounds are a solid all-around solution as the burning damage will cook heavily armored or agile opponents equally, assuming you can pour on the heat.
 
-- Passive Effect: All shots increase target temperature. Enemies take ticking damage when hot enough.
-- Aimed Shot: Explosive Blast (Raises temperature significantly)
-- Rapid Shot:
-- Ammo change buff: ?
+- Explosive Blast: Raises temperature massively. Normal range and damage
+- Dragon's Breath: Raised temperature (3x). +1 range
+- Move & Shoot: ?
+
 
 ## Cyclone
 
 While Magnum and Ignite rounds prioritize damage in some form above all else, Cyclone bullets are born of another philosophy.  With the power of crystallized gales and gravity runes they are able to provide flexibility both in offense and defense. Bullets paths can be curved to track agile opponents, hurricane force winds can knock back and with sufficient charge even bolts of lightning can be harnessed.
 
-- Passive Effect: +2 Range, -1 Strength
-- Aimed Shot: Air Lance - Add Static Charged status, applies piercing damage if struck with a skill that consumes it soon (Rapid Shot?)
-- Rapid Shot: Tornado Shot
-- Ammo change buff: ?
+- Air Lance: Consumes static charge for knock back. +2 Range, -1 Damage
+- Tornado Shot: Consumes static charge for damage. (3x). +2 Range
+- Move & Shoot: Add Static Charged status, applies piercing damage if struck with a skill that consumes it. +1 Range
+
 
 ### Shoot and move (endurance)
 
