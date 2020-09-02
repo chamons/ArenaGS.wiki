@@ -35,7 +35,7 @@
 - [x] Triple shot [easy]
 - [x] Shoot and move [moderate]
 - [x] Atune ammo [hard]
-- [ ] Showdown [hard] ("Adrenaline" resource)
+- [ ] Utility skill (with "Adrenaline" resource) [medium]
 - [x] Bullets [very_hard]
    
 ## Bird Phases
