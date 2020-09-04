@@ -24,10 +24,15 @@ A random assortment of ideas for interesting boss fights and mechanics:
 
 - Phase 2 - Bombing Runs
    - Disappear for x seconds, drop bombs that explode after y seconds
-   - Then repeat ground combat for z seconds  
+   - Then repeat ground combat for z seconds
 
-Phases:
-- Ranged beam in lines or melee hit with knock back?
-- Bird drops don’t stand there that explode into beams 
-- Spawn multiple eggs, high armor. If not destroyed in x turns spawn adds. 
-- Bird flies up then does a pass across the map, along with exploding feathers and an egg or two. 
+- Phase 3 - Spawn Eggs
+   - Throw eggs in sets of x (that spawn mini adds after y seconds)
+   - Wind that knockbacks and damages
+   - Ground combat for y seconds
+   - Repeat 
+
+- Phase 4 - Finale
+   - Disappear for x seconds, drop combination of eggs and bombs
+   - Then repeat ground combat for z seconds
+   - Repeat 
