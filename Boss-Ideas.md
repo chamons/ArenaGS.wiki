@@ -15,6 +15,7 @@ A random assortment of ideas for interesting boss fights and mechanics:
 - Horde of zombies or bees 
 - Multiple boss phases 
 - Flower boss?
+- Environmental Damage (explosions, etc)
 
 # Bird
 
