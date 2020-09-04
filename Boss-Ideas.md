@@ -18,6 +18,14 @@ A random assortment of ideas for interesting boss fights and mechanics:
 
 # Bird
 
+- Phase 1 - Ground Combat
+   - If short range (melee): Direct Feather Blast
+   - If long Range: Shoot feather "orb" that moves forward doing damage until hit.
+
+- Phase 2 - Bombing Runs
+   - Disappear for x seconds, drop bombs that explode after y seconds
+   - Then repeat ground combat for z seconds  
+
 Phases:
 - Ranged beam in lines or melee hit with knock back?
 - Bird drops don’t stand there that explode into beams 
