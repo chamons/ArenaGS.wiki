@@ -40,8 +40,8 @@
    
 ## Bird Phases
 - Phase 1 - Ground Combat
-   - [ ] If short range (melee): Direct Feather Blast
-   - [ ] If long Range: Shoot feather "orb" that moves forward doing damage until hit.
+   - [x] If short range (melee): Direct Feather Blast
+   - [x] If long Range: Shoot feather "orb" that moves forward doing damage until hit.
 
 - Phase 2 - Bombing Runs
    - [ ] Disappear for x seconds, drop bombs that explode after y seconds
