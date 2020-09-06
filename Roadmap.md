@@ -62,6 +62,7 @@
 - [ ] - 3 back to back interesting fights
 
 # Later
+- [ ] Help
 - [ ] Polish issues
 - [ ] UX to see next X actions?
 - [ ] Move as much as reasonable to resources files?
