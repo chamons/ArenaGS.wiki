@@ -39,12 +39,25 @@
 - [x] Bullets [very_hard]
    
 ## Bird Phases
-- [ ] Ranged Beam [easy]
-- [ ] Melee knockback [moderate] (AOE melee & Knockback)
-- [ ] Explosions with many beams [moderate]
-- [ ] Spawn armored eggs, spawn enemy on hatch [moderate]
-- [ ] Bird Pass [moderate] (if rest done)
+- Phase 1 - Ground Combat
+   - [ ] If short range (melee): Direct Feather Blast
+   - [ ] If long Range: Shoot feather "orb" that moves forward doing damage until hit.
 
+- Phase 2 - Bombing Runs
+   - [ ] Disappear for x seconds, drop bombs that explode after y seconds
+   - [ ] Then repeat ground combat for z seconds
+ 
+- Phase 3 - Spawn Eggs
+   - [ ] Throw eggs in sets of x (that spawn mini adds after y seconds)
+   - [ ] Wind that knockbacks and damages
+   - [ ] Ground combat for y seconds
+   - [ ] Repeat 
+
+- Phase 4 - Finale
+   - [ ] Disappear for x seconds, drop combination of eggs and bombs
+   - [ ] Then repeat ground combat for z seconds
+   - [ ] Repeat
+ 
 # Phase 4 - Tech Demo
 - [ ] - 3 back to back interesting fights
 
