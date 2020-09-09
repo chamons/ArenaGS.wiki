@@ -19,7 +19,7 @@ A random assortment of ideas for interesting boss fights and mechanics:
 
 # Bird
 
-Focus on range management, dodging bolts/bombs, and a side on DPS race/add management.
+Multiple phased fight with a focus on range management, dodging bolts/bombs, and a side on DPS race/add management.
 
 - Phase 1 - Ground Combat
    - If short range (melee): Direct Feather Blast
@@ -42,7 +42,7 @@ Focus on range management, dodging bolts/bombs, and a side on DPS race/add manag
 
 # Elementalist Summoner 
 
-Focus on add management, with a side of dodging. Need to clear adds faster than they come or DPS race the summoner. 
+Single phase focus on add management, with a side of dodging. Need to clear adds faster than they come or DPS race the summoner. 
 
 - Starts off with one greater elemental.
 - Casts elemental support spells until gain enough charge to summon more.
