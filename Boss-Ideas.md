@@ -19,6 +19,8 @@ A random assortment of ideas for interesting boss fights and mechanics:
 
 # Bird
 
+Focus on range management, dodging bolts/bombs, and a side on DPS race/add management.
+
 - Phase 1 - Ground Combat
    - If short range (melee): Direct Feather Blast
    - If long Range: Shoot feather "orb" that moves forward doing damage until hit.
@@ -37,3 +39,16 @@ A random assortment of ideas for interesting boss fights and mechanics:
    - Disappear for x seconds, drop combination of eggs and bombs
    - Then repeat ground combat for z seconds
    - Repeat 
+
+# Elementalist Summoner 
+
+Focus on add management, with a side of dodging. Need to clear adds faster than they come or DPS race the summoner. 
+
+- Starts off with one greater elemental.
+- Casts elemental support spells until gain enough charge to summon more.
+   - Some are buffs on self/summons
+   - Maybe a DOT or debuf?
+   - A pulsing set of tiles that do damage (lava floor? storm cloud?)
+   - Gale (knockback?)
+- Summon one or more "greater" elemental that do a single dodgable attack (Air throw bolts, Earth charges and does field slam, etc)
+- Summon a portal that over times summons multiple "lesser" elementals until closed
