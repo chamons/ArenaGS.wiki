@@ -44,8 +44,8 @@
    - [x] If long Range: Shoot feather "orb" that moves forward doing damage until hit.
 
 - Phase 2 - Bombing Runs
-   - [ ] Disappear for x seconds, drop bombs that explode after y seconds
-   - [ ] Then repeat ground combat for z seconds
+   - [x] Disappear for x seconds, drop bombs that explode after y seconds
+   - [x] Then repeat ground combat for z seconds
  
 - Phase 3 - Spawn Eggs
    - [ ] Throw eggs in sets of x (that spawn mini adds after y seconds)
