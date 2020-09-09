@@ -52,3 +52,7 @@ Single phase focus on add management, with a side of dodging. Need to clear adds
    - Gale (knockback?)
 - Summon one or more "greater" elemental that do a single dodgable attack (Air throw bolts, Earth charges and does field slam, etc)
 - Summon a portal that over times summons multiple "lesser" elementals until closed
+
+# Orc Party
+
+Single phase burst fight. A party of weaker specialists which outnumber you attack. Use AOE, crowd control, or range to thin the herd before being overwhelmed. 
