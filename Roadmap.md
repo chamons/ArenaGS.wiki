@@ -48,10 +48,9 @@
    - [x] Then repeat ground combat for z seconds
  
 - Phase 3 - Spawn Eggs
-   - [ ] Throw eggs in sets of x (that spawn mini adds after y seconds)
+   - [x] Throw eggs in sets of x (that spawn mini adds after y seconds)
    - [ ] Wind that knockbacks and damages
-   - [ ] Ground combat for y seconds
-   - [ ] Repeat 
+   - [x] Ground combat for y seconds
 
 - Phase 4 - Finale
    - [ ] Disappear for x seconds, drop combination of eggs and bombs
