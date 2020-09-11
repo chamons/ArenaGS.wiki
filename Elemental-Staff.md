@@ -1,4 +1,13 @@
 # Elemental Skill Ideas:
+
+Ice spikes
+Fire walls
+Meteor 
+Blizzards
+Earth spikes
+
+## Name parts:
+
 - Ice lance
 - Dragon fire
 - Absolute zero
