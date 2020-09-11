@@ -53,11 +53,12 @@
    - [x] Ground combat for y seconds
 
 - Phase 4 - Finale
-   - [ ] Disappear for x seconds, drop combination of eggs and bombs
-   - [ ] Then repeat ground combat for z seconds
-   - [ ] Repeat
+   - [x] Disappear for x seconds, drop combination of eggs and bombs
+   - [x] Then repeat ground combat for z seconds
  
 # Phase 4 - Tech Demo
+- [ ] - Enough UX to be enjoyable
+- [ ] - Balance bird fight
 - [ ] - 3 back to back interesting fights
 
 # Later
