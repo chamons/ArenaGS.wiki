@@ -17,6 +17,7 @@ A random assortment of ideas for interesting boss fights and mechanics:
 - Flower boss?
 - Environmental Damage (explosions, etc)
 - Ogre monster that throws rocks and swings tree trunks
+- Tower or monolith that summons adds. Maybe some kinda environmental fight where there are "laser drills" and it adds poison/storm/death if you don't turn off mini outposts? 
 
 # Bird
 
