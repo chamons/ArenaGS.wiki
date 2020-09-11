@@ -5,6 +5,10 @@ Heat -100 to 100
 - Under - frost slows all actions
 - Move towards 0 every turn
 
+## More Effects
+- Poison
+- Bleed
+
 ## Traits
 - Swift strike - dodge counts for less
 - Clumsy trike - dodge counts for more
