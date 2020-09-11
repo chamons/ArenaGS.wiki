@@ -58,3 +58,8 @@ Single phase focus on add management, with a side of dodging. Need to clear adds
 # Orc Party
 
 Single phase burst fight. A party of weaker specialists which outnumber you attack. Use AOE, crowd control, or range to thin the herd before being overwhelmed. 
+
+# Dark Knight
+
+- Ice and Shadow effects?
+- Maybe a set of knights? pair?
