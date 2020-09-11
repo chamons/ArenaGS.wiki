@@ -49,7 +49,7 @@
  
 - Phase 3 - Spawn Eggs
    - [x] Throw eggs in sets of x (that spawn mini adds after y seconds)
-   - [ ] Wind that knockbacks and damages
+   - [x] Wind that knockbacks and damages
    - [x] Ground combat for y seconds
 
 - Phase 4 - Finale
