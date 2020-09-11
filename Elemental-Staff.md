@@ -1,10 +1,10 @@
 # Elemental Skill Ideas:
 
-Ice spikes
-Fire walls
-Meteor 
-Blizzards
-Earth spikes
+- Ice spikes
+- Fire walls
+- Meteor 
+- Blizzards
+- Earth spikes
 
 ## Name parts:
 
