@@ -16,6 +16,7 @@ A random assortment of ideas for interesting boss fights and mechanics:
 - Multiple boss phases 
 - Flower boss?
 - Environmental Damage (explosions, etc)
+- Ogre monster that throws rocks and swings tree trunks
 
 # Bird
 
