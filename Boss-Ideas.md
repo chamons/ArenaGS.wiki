@@ -50,27 +50,27 @@ Single phase focus on add management, with a side of dodging. Need to clear adds
 
 ## Water
 - [ ] Extra Health
-- [ ] Ice Shard (Short Range bolt)
 - [ ] Tidal Surge (Code AOE w\ Knockback)
 - [ ] Healing Mist (Buff, regen)
+- [ ] [Later?] Ice Shard (Short Range bolt)
 
 ## Fire
 - [ ] Absorb barrier for almost all of health (healing mist does not help)
 - [ ] Magma Eruption (Field that explodes for minor damage and does ticking damage for awhile)
 - [ ] Lava Bolt (Ranged)
-- [ ] Fire Wall (Fields that tick for damage when stepping itno
+- [ ] [Later?] Fire Wall (Fields that tick for damage when stepping itno
 
 ## Air
 - [ ] Dodge
 - [ ] Tornado (Wobbly orb)
 - [ ] Lightning Surge (Range)
-- [ ] One with the Skies - Escape for range + a bit of health
+- [ ] [Later?] One with the Skies - Escape for range + a bit of health
 
 ## Earth
 - [ ] 1 Armor
 - [ ] Earthen Rage (Line charge w\ knockback)
 - [ ] Pummel (melee)
-- [ ] Stone Slam (3 squares in front dodgable slam)
+- [ ] [Later?] Stone Slam (3 squares in front dodgable slam)
 
 ## Summoner
 - [ ] Summon Elemental (requires charge, max 4, no duplicates)
