@@ -87,10 +87,15 @@ Each party members has two abilities?
 
 # Tutorial Golem
 
+- [ ] 1 Armor
 - [ ] Ground Slam (Line of fields that explode in 2 turns, yellow then red)
 - [ ] Punch (Melee)
 
 # Dark Knight
 
-- Ice and Shadow effects?
-- Maybe a set of knights? pair?
+- [ ] 1 Armor, 1 Dodge
+- [ ] Shadow's Grasp (Pull 2 squares closer, only use if ranged)
+- [ ] Aura of Despair 
+- [ ] Rights of Torment (?)
+- [ ] Arctic Slash
+- [ ] Chilling Burst
