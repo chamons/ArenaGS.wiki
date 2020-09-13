@@ -78,9 +78,17 @@ Single phase focus on add management, with a side of dodging. Need to clear adds
 - [ ] Intensify Elements - Buff that doubles their base boost (armor, dodge, absorb, health) for long duration 
 - [ ] Call Lightning - Only combat ability. Lowest priority, field that does damage in 2 turns
 - [ ] Invoke the Elements (when left alone, do nothing but gain lots of charge)
+
 # Orc Party
 
 Single phase burst fight. A party of weaker specialists which outnumber you attack. Use AOE, crowd control, or range to thin the herd before being overwhelmed. 
+
+Each party members has two abilities? 
+
+# Tutorial Golem
+
+- [ ] Ground Slam (Line of fields that explode in 2 turns, yellow then red)
+- [ ] Punch (Melee)
 
 # Dark Knight
 
