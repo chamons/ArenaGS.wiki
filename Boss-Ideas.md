@@ -79,23 +79,30 @@ Single phase focus on add management, with a side of dodging. Need to clear adds
 - [ ] Call Lightning - Only combat ability. Lowest priority, field that does damage in 2 turns
 - [ ] Invoke the Elements (when left alone, do nothing but gain lots of charge)
 
-# Orc Party
 
-Single phase burst fight. A party of weaker specialists which outnumber you attack. Use AOE, crowd control, or range to thin the herd before being overwhelmed. 
+# Dark Knight
 
-Each party members has two abilities? 
+A terrifying single phase fight with a knight who's given into the powers of frost and shadow. Can control distance with pulls and charges, with a side of debufs.
+
+- [ ] 1 Armor, 1 Dodge
+- [ ] Shadow's Grasp (Pull 2 squares closer, only use if ranged)
+- [ ] Aura of Despair 
+- [ ] Rights of Torment (Charge 1 and strike?)
+- [ ] Arctic Slash
+- [ ] Chilling Burst
 
 # Tutorial Golem
+
+Single phase fight to learn the game. Only for tutorial.
 
 - [ ] 1 Armor
 - [ ] Ground Slam (Line of fields that explode in 2 turns, yellow then red)
 - [ ] Punch (Melee)
 
-# Dark Knight
 
-- [ ] 1 Armor, 1 Dodge
-- [ ] Shadow's Grasp (Pull 2 squares closer, only use if ranged)
-- [ ] Aura of Despair 
-- [ ] Rights of Torment (?)
-- [ ] Arctic Slash
-- [ ] Chilling Burst
+
+# Orc Party
+
+Single phase burst fight. A party of weaker specialists which outnumber you attack. Use AOE, crowd control, or range to thin the herd before being overwhelmed. 
+
+Each party members has two abilities? 
