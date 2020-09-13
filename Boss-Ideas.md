@@ -50,9 +50,9 @@ Single phase focus on add management, with a side of dodging. Need to clear adds
 
 ## Water
 - [x] Extra Health
-- [ ] Tidal Surge (Code AOE w\ Knockback)
-- [ ] Healing Mist (Buff, regen)
-- [ ] [Later?] Ice Shard (Short Range bolt)
+- [x] Tidal Surge (Code AOE w\ Knockback)
+- [x] Healing Mist (Buff, regen)
+- [x] Ice Shard (Short Range bolt)
 
 ## Fire
 - [x] Absorb barrier for almost all of health (healing mist does not help)
