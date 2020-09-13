@@ -46,28 +46,28 @@ Multiple phased fight with a focus on range management, dodging bolts/bombs, and
 
 Single phase focus on add management, with a side of dodging. Need to clear adds faster than they come or DPS race the summoner. 
 
-- [ ] Starts with 1 elemental +1 per difficulty
+- [x] Starts with 1 elemental +1 per difficulty
 
 ## Water
-- [ ] Extra Health
+- [x] Extra Health
 - [ ] Tidal Surge (Code AOE w\ Knockback)
 - [ ] Healing Mist (Buff, regen)
 - [ ] [Later?] Ice Shard (Short Range bolt)
 
 ## Fire
-- [ ] Absorb barrier for almost all of health (healing mist does not help)
+- [x] Absorb barrier for almost all of health (healing mist does not help)
 - [ ] Magma Eruption (Field that explodes for minor damage and does ticking damage for awhile)
 - [ ] Lava Bolt (Ranged)
 - [ ] [Later?] Fire Wall (Fields that tick for damage when stepping itno
 
 ## Air
-- [ ] Dodge
+- [x] Dodge
 - [ ] Tornado (Wobbly orb)
 - [ ] Lightning Surge (Range)
 - [ ] [Later?] One with the Skies - Escape for range + a bit of health
 
 ## Earth
-- [ ] 1 Armor
+- [x] 1 Armor
 - [ ] Earthen Rage (Line charge w\ knockback)
 - [ ] Pummel (melee)
 - [ ] [Later?] Stone Slam (3 squares in front dodgable slam)
