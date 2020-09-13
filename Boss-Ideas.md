@@ -46,15 +46,38 @@ Multiple phased fight with a focus on range management, dodging bolts/bombs, and
 
 Single phase focus on add management, with a side of dodging. Need to clear adds faster than they come or DPS race the summoner. 
 
-- Starts off with one greater elemental.
-- Casts elemental support spells until gain enough charge to summon more.
-   - Some are buffs on self/summons
-   - Maybe a DOT or debuf?
-   - A pulsing set of tiles that do damage (lava floor? storm cloud?)
-   - Gale (knockback?)
-- Summon one or more "greater" elemental that do a single dodgable attack (Air throw bolts, Earth charges and does field slam, etc)
-- Summon a portal that over times summons multiple "lesser" elementals until closed
+- [ ] Starts with 1 elemental +1 per difficulty
 
+## Water
+- [ ] Extra Health
+- [ ] Ice Shard (Short Range bolt)
+- [ ] Tidal Surge (Code AOE w\ Knockback)
+- [ ] Healing Mist (Buff, regen)
+
+## Fire
+- [ ] Absorb barrier for almost all of health (healing mist does not help)
+- [ ] Magma Eruption (Field that explodes for minor damage and does ticking damage for awhile)
+- [ ] Lava Bolt (Ranged)
+- [ ] Fire Wall (Fields that tick for damage when stepping itno
+
+## Air
+- [ ] Dodge
+- [ ] Tornado (Wobbly orb)
+- [ ] Lightning Surge (Range)
+- [ ] One with the Skies - Escape for range + a bit of health
+
+## Earth
+- [ ] 1 Armor
+- [ ] Earthen Rage (Line charge w\ knockback)
+- [ ] Pummel (melee)
+- [ ] Stone Slam (3 squares in front dodgable slam)
+
+## Summoner
+- [ ] Summon Elemental (requires charge, max 4, no duplicates)
+- [ ] Frost Armor (self buff, gain 1 armor)
+- [ ] Intensify Elements - Buff that doubles their base boost (armor, dodge, absorb, health) for long duration 
+- [ ] Call Lightning - Only combat ability. Lowest priority, field that does damage in 2 turns
+- [ ] Invoke the Elements (when left alone, do nothing but gain lots of charge)
 # Orc Party
 
 Single phase burst fight. A party of weaker specialists which outnumber you attack. Use AOE, crowd control, or range to thin the herd before being overwhelmed. 
