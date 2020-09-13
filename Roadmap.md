@@ -57,6 +57,6 @@
    - [x] Then repeat ground combat for z seconds
  
 # Phase 4 - Tech Demo
-- [ ] - Enough UX to be enjoyable
-- [ ] - Balance bird fight
+- [x] - Enough UX to be enjoyable
+- [x] - Balance bird fight
 - [ ] - 3 back to back interesting fights
