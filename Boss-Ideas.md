@@ -56,8 +56,8 @@ Single phase focus on add management, with a side of dodging. Need to clear adds
 
 ## Fire
 - [x] Absorb barrier for almost all of health (healing mist does not help)
-- [ ] Magma Eruption (Field that explodes for minor damage and does ticking damage for awhile)
-- [ ] Lava Bolt (Ranged)
+- [x] Magma Eruption (Field that explodes for minor damage and does ticking damage for awhile)
+- [x] Lava Bolt (Ranged)
 - [ ] [Later?] Fire Wall (Fields that tick for damage when stepping itno
 
 ## Air
