@@ -59,4 +59,12 @@
 # Phase 4 - Tech Demo
 - [x] - Enough UX to be enjoyable
 - [x] - Balance bird fight
-- [ ] - 3 back to back interesting fights
+- [x] - 3 back to back interesting fights
+
+# Phase 5 - 'Release Stuff' for Friends and Family Demo
+- [ ] Help or Tutorial
+- [ ] Tooltip System
+- [ ] Move to UI Art
+- [ ] Long health bar for boss
+- [ ] Remove cheat keys to debug builds
+- [ ] Test crash reporting on other machines
