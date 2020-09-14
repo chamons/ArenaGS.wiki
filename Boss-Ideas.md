@@ -62,8 +62,9 @@ Single phase focus on add management, with a side of dodging. Need to clear adds
 
 ## Air
 - [x] Dodge
-- [ ] Tornado (Wobbly orb)
-- [ ] Lightning Surge (Range)
+- [ ] ~Tornado (Wobbly orb)~
+- [x] Lightning Surge (Range)
+- [x] Hailstone
 - [ ] [Later?] One with the Skies - Escape for range + a bit of health
 
 ## Earth
