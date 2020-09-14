@@ -69,16 +69,17 @@ Single phase focus on add management, with a side of dodging. Need to clear adds
 
 ## Earth
 - [x] 1 Armor
-- [ ] Earthen Rage (Line charge w\ knockback)
-- [ ] Pummel (melee)
+- [x] Earthen Rage (Line charge w\ knockback)
+- [x] Pummel (melee)
+- [x] Rock Slide (Mini line charge)
 - [ ] [Later?] Stone Slam (3 squares in front dodgable slam)
 
 ## Summoner
-- [ ] Summon Elemental (requires charge, max 4, no duplicates)
-- [ ] Frost Armor (self buff, gain 1 armor)
+- [x] Summon Elemental (requires charge, max 4, no duplicates)
+- [x] Frost Armor (self buff, gain 1 armor)
 - [ ] Intensify Elements - Buff that doubles their base boost (armor, dodge, absorb, health) for long duration 
-- [ ] Call Lightning - Only combat ability. Lowest priority, field that does damage in 2 turns
-- [ ] Invoke the Elements (when left alone, do nothing but gain lots of charge)
+- [x] Call Lightning - Only combat ability. Lowest priority, field that does damage in 2 turns
+- [x] Invoke the Elements (when left alone, do nothing but gain lots of charge)
 
 
 # Dark Knight
