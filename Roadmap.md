@@ -62,9 +62,9 @@
 - [x] - 3 back to back interesting fights
 
 # Phase 5 - 'Release Stuff' for Friends and Family Demo
+- [x] Move to UI Art
 - [ ] Help or Tutorial
 - [ ] Tooltip System
-- [ ] Move to UI Art
 - [ ] Long health bar for boss
 - [ ] Remove cheat keys to debug builds
 - [ ] Test crash reporting on other machines
