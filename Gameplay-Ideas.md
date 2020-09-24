@@ -6,6 +6,15 @@ Two kinda of battles:
    - Maybe this will have darkest dungeon style supplies/buffs
    - Maybe there should be events/choices?
 
+- Choose rewards based upon next level (get to preview enemies and reward somehow)
+   - Expedition gives you more money but encounter gives you guaranteed upgrade item.
+
+##  Modular weapons
+
+- Instead of 5 skills three ammo as a form of progression let you install modules (gun:gear parts, glyphs, crystals, they unlock some of the kit). 
+- Have more than max total to pick between. 
+- Start with basic attack and choose one part at start?
+
 ## Skills based upon equipment
 
 - Skills based upon equipment choices
