@@ -16,3 +16,10 @@ Heat -100 to 100
 - Blunt strike - armor counts for more
 - Heat/cold resistance (vulnerability) - increase (reduce) cap before burn/frost
 - Increased/reduced: movement, life, armor, dodge
+
+- If x then y perks
+- If enemy on fire/shock do more damage or renew or whatever
+- If aim then armored
+- If close then
+- If far then
+- You can no longer x but y
