@@ -1,5 +1,11 @@
 ## Arena Small Scale Combat
 
+Two kinda of battles:
+- Encounters - A single large scale fight
+- Expedition - A set of smaller fights, leading to a final encounter.
+   - Maybe this will have darkest dungeon style supplies/buffs
+   - Maybe there should be events/choices?
+
 ## Skills based upon equipment
 
 - Skills based upon equipment choices
@@ -21,12 +27,6 @@ Imagine two swords:
 - One has the traits Airborn (Add skill flying leap 15 second cooldown, move 6 tiles forward, strike the first enemy in path) and Stone Skin (Activate, next 2 attacks do 1 reduce damage, -1 movement while active).
     - You have mobility and the ability to tank some damage, if you know it is coming. 
 
-
-## Combat
-
-- Armor - 10/5 - From each hit reduce by 5 up to a total of 10 each turn. Better for many smaller hits
-- Dodge - 15 - From the first hit reduce by 15. Strong against a few hits.
-- Different enemies can have single and multi hits, so some are better than others.
 
 ## Rewards 
 
