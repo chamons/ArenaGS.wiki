@@ -29,6 +29,15 @@ Two kinda of battles:
 - Maybe something like Dawn of War 2, where there are 4-5 point dumps, and you add them to get abilities, or a full tree?
 
 ## Ideas
+
+More Skill Types:
+
+- Chain between enemy
+- Aoe blast
+- Damage and then (summon,field) 
+- Point blank aoe
+
+
 Imagine two swords:
 - Both give slash, forward thrust, and parry skill (Default for all sword)
 - One has the trait Quickness which applies a status to the player. Even 5 seconds the next slash is instant.
