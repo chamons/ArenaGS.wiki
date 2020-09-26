@@ -63,8 +63,8 @@
 
 # Phase 5 - 'Release Stuff' for Friends and Family Demo
 - [x] Move to UI Art
-- [ ] Help or Tutorial
-- [ ] Tooltip System
+- [ ] [Help or Tutorial](https://github.com/chamons/ArenaGS/issues/219)
+- [ ] [Tooltip System](https://github.com/chamons/ArenaGS/issues/219)
 - [ ] Long health bar for boss
 - [ ] Remove cheat keys to debug builds
 - [ ] Test crash reporting on other machines
