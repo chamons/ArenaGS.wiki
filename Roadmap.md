@@ -65,6 +65,6 @@
 - [x] Move to UI Art
 - [x] [Help or Tutorial](https://github.com/chamons/ArenaGS/issues/219)
 - [x] [Tooltip System](https://github.com/chamons/ArenaGS/issues/219)
-- [ ] Long health bar for boss
-- [ ] Remove cheat keys to debug builds
+- [x] Long health bar for boss
+- [x] Remove cheat keys to debug builds
 - [ ] Test crash reporting on other machines
