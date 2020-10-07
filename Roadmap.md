@@ -67,4 +67,10 @@
 - [x] [Tooltip System](https://github.com/chamons/ArenaGS/issues/219)
 - [x] Long health bar for boss
 - [x] Remove cheat keys to debug builds
-- [ ] Test crash reporting on other machines
+- [x] Test crash reporting on other machines
+- [ ] Make multi square explosions show other squares somehow
+- [ ] Fix stage 3 bird hatching
+- [ ] Show icons on overlay for regen / armor / other things?
+- [ ] Teach AI to not walk into their own explosions
+- [ ] Test Full screen on macOS
+- [ ] Make golem always first difficulty fight, then bird, then random?
