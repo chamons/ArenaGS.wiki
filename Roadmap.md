@@ -68,7 +68,7 @@
 - [x] Long health bar for boss
 - [x] Remove cheat keys to debug builds
 - [x] Test crash reporting on other machines
-- [ ] Make multi square explosions show other squares somehow
+- [x] Make multi square explosions show other squares somehow
 - [ ] Fix stage 3 bird hatching
 - [ ] Show icons on overlay for regen / armor / other things?
 - [ ] Teach AI to not walk into their own explosions
