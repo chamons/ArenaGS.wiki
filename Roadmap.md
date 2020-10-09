@@ -70,7 +70,7 @@
 - [x] Test crash reporting on other machines
 - [x] Make multi square explosions show other squares somehow
 - [ ] Fix stage 3 bird hatching
-- [ ] Show icons on overlay for regen / armor / other things?
+- [x] Show icons on overlay for regen / armor / other things?
 - [ ] Teach AI to not walk into their own explosions
-- [ ] Test Full screen on macOS
+- [x] Test Full screen on macOS (https://github.com/chamons/ArenaGS/issues/231)
 - [ ] Make golem always first difficulty fight, then bird, then random?
