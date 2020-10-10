@@ -69,7 +69,7 @@
 - [x] Remove cheat keys to debug builds
 - [x] Test crash reporting on other machines
 - [x] Make multi square explosions show other squares somehow
-- [ ] Fix stage 3 bird hatching
+- [x] Fix stage 3 bird hatching
 - [x] Show icons on overlay for regen / armor / other things?
 - [ ] Teach AI to not walk into their own explosions
 - [x] Test Full screen on macOS (https://github.com/chamons/ArenaGS/issues/231)
