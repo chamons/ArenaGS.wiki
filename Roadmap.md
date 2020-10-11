@@ -74,3 +74,5 @@
 - [x] Teach AI to not walk into their own explosions
 - [x] Test Full screen on macOS (https://github.com/chamons/ArenaGS/issues/231)
 - [x] Make golem always first difficulty fight, then bird, then random?
+
+Now tracked in: https://github.com/chamons/ArenaGS/projects/1
